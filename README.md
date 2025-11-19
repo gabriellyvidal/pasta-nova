@@ -1,5 +1,7 @@
 # Aplicação de Chat com Autenticação Básica
 
+## Trabalho
+
 **Guia Completo** | **Stack:** FastAPI + Jinja2 + SQLite + SSE
 
 ---
